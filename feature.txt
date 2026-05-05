@@ -1,0 +1,2 @@
+This branch demonstrates how to use the multi-cursor feature in VS Code, 
+which allows you to edit multiple lines at once.
