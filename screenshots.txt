@@ -1,0 +1,9 @@
+Initial Commit: I initialized the repository and made the first commit with the README.
+
+Branch Creation: Created a branch named feature to work on new updates.
+
+Feature Addition: Added the feature.txt file and committed it to the feature branch.
+
+Pull Request: Opened a PR on GitHub to merge the feature branch into main (Closes #1).
+
+Merge: Successfully reviewed the code with inline comments and merged it into the main branch.
